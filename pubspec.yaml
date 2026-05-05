@@ -1,0 +1,65 @@
+name: city_explorer
+description: "A comprehensive Flutter sample app for AI migration framework testing."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management — BLoC
+  flutter_bloc: ^9.1.0
+  equatable: ^2.0.7
+
+  # Networking
+  http: ^1.6.0
+
+  # Permissions
+  permission_handler: ^11.3.0
+
+  # Camera & Gallery
+  image_picker: ^1.1.2
+
+  # Location
+  geolocator: ^13.0.2
+
+  # Local Storage
+  shared_preferences: ^2.3.0
+  path_provider: ^2.1.5
+
+  # Image Caching
+  cached_network_image: ^3.4.1
+
+  # Internationalization / Formatting
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Outfit
+      fonts:
+        - asset: assets/fonts/Outfit-Regular.ttf
+        - asset: assets/fonts/Outfit-Bold.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
